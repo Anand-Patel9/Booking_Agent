@@ -1,0 +1,64 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.so
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ---- Streamlit ----
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# ---- Environment & Credentials ----
+.env
+*.env
+secrets.toml
+
+# ---- OS & IDE Files ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- Logs ----
+*.log
+logs/
+nohup.out
+
+# ---- Build / Cache ----
+build/
+dist/
+*.egg-info/
+.eggs/
+.cache/
+.pytest_cache/
+
+# ---- Jupyter / Notebooks ----
+.ipynb_checkpoints/
+
+# ---- Temporary / Backup Files ----
+*.bak
+*.tmp
+*.temp
+*.old
+*~
+
+# ---- Dependency / Output Files ----
+Pipfile.lock
+poetry.lock
+
+# ---- Misc ----
+*.sqlite3
+*.db
